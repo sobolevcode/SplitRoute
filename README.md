@@ -5,6 +5,9 @@
 Приложение построено по принципу **«включил и работает»**: на телевизоре достаточно выбрать нужный режим и нажать старт, а подписки, серверы и настройки удобно управляются с телефона или ПК через встроенный веб-пульт.
 
 ---
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/splitroute/vk.jpg" alt="ProxyTune Preview" width="600">
+</p>
 
 ## Ключевые возможности
 
@@ -16,9 +19,6 @@
 * **Оптимизация под железо ТВ:** жёсткие лимиты памяти для ядра (`GOMEMLIMIT=64MiB`) и сервиса (`32 MB` V8 heap), а также сторожевой скрипт (`watchdog`), который гарантированно восстанавливает сеть при остановке или сбое.
 
 ---
-<p align="center">
-  <img src="https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/splitroute/vk.jpg" alt="ProxyTune Preview" width="600">
-</p>
 
 ## Режимы работы
 
