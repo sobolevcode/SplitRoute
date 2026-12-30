@@ -1,0 +1,31 @@
+{
+  "id": "com.splitroute",
+  "version": "1.0.2",
+  "vendor": "SobolevCode",
+  "type": "web",
+  "main": "index.html",
+  "title": "SplitRoute",
+  "appDescription": "DPI bypass + VPN + hybrid split for rooted LG webOS (awgm-box core)",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "iconColor": "#000000",
+  "uiRevision": "2",
+  "resolution": "1920x1080",
+  "bgColor": "#0f1115",
+  "transparent": false,
+  "requiredMemory": 64,
+  "handlesAppClose": false,
+  "allowNative": true,
+  "requiredPermissions": [
+    "application.management",
+    "systemconfig.query",
+    "network.query"
+  ],
+  "requiredACG": [
+    "systemconfig.query",
+    "network.query"
+  ],
+  "services": [
+    "com.splitroute.service"
+  ]
+}

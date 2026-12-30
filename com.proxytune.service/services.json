@@ -1,0 +1,11 @@
+{
+  "id": "com.splitroute.service",
+  "description": "SplitRoute awgm-box Core Service",
+  "services": [
+    {
+      "name": "com.splitroute.service",
+      "description": "SplitRoute awgm-box Service",
+      "keepAlive": true
+    }
+  ]
+}
