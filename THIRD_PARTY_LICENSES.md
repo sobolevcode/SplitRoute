@@ -1,12 +1,18 @@
 # Third-Party Licenses
 
-В релизных сборках **SplitRoute** (собственный код распространяется под лицензией **GNU GPL v3.0**, см. `LICENSE`) используются следующие сторонние компоненты:
+Собственный код **SplitRoute** распространяется под лицензией **GNU GPL v3.0** (см. `LICENSE`). В релизных сборках используются следующие сторонние компоненты:
 
 | Компонент | Роль в пакете | Лицензия | Источник |
 | :--- | :--- | :--- | :--- |
-| `awgm-box` | Ядро маршрутизации и `desync2` (с локальными патчами `tlsspoof` / `tlsspoof2`) | GPL-3.0 (уточните актуальный тег/ветку репозитория) | https://github.com/hoaxisr/awgm-box/releases |
-| `static-curl` | Статическая утилита `curl` для сетевых проверок | MIT / curl (уточните в репозитории апстрима) | https://github.com/moparisthebest/static-curl |
-| `cacert.pem` | Бандл корневых сертификатов (`SSL_CERT_FILE`) | MPL-2.0 (уточните источник бандла) | https://curl.se/docs/caextract.html |
+| `awgm-box` | Ядро маршрутизации и `desync2` (с локальными патчами `tlsspoof` / `tlsspoof2`) | GPL-3.0 + ограничение на имя/ассоциацию (см. ниже) | https://github.com/hoaxisr/awgm-box/releases |
+| `static-curl` | Статическая утилита `curl` для сетевых проверок | См. лицензию в репозитории апстрима | https://github.com/moparisthebest/static-curl |
+| `cacert.pem` | Бандл корневых сертификатов (`SSL_CERT_FILE`) | MPL-2.0 (проверьте источник бандла) | https://curl.se/docs/caextract.html |
+
+## `awgm-box` — копирайт и примечание
+
+> Copyright (C) 2022 by nekohasekai <contact-sagernet@sekai.icu>
+>
+> Распространяется на условиях GNU General Public License версии 3 (или более поздней). Дополнительно: производные работы не могут использовать название компонента или подразумевать связь с ним без предварительного согласия.
 
 ## Примечания
-* Для готовых бинарников соблюдаются условия исходных лицензий; локальные изменения в `common/tlsspoof/namespace_linux.go` и `common/tlsspoof2/namespace_linux.go` при необходимости фиксируются патчем/коммитом в исходниках ядра.
+* Для готовых бинарников соблюдаются условия исходных лицензий; локальные изменения в `common/tlsspoof/namespace_linux.go` и `common/tlsspoof2/namespace_linux.go` при необходимости фиксируются патчем или коммитом в исходниках ядра.
